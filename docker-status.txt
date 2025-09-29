@@ -1,0 +1,10 @@
+CONTAINER ID   IMAGE                COMMAND                  CREATED          STATUS                   PORTS                    NAMES
+e9e709b7cc2f   exercise1-service1   "python main.py"         29 seconds ago   Up 28 seconds            0.0.0.0:8199->8199/tcp   exercise1-service1-1
+a929ffc81aef   exercise1-service2   "./service2"             29 seconds ago   Up 28 seconds            8080/tcp                 exercise1-service2-1
+ba077abd4e31   exercise1-storage    "java -jar target/ub…"   29 seconds ago   Up 28 seconds            3000/tcp                 exercise1-storage-1
+
+NETWORK ID     NAME                              DRIVER    SCOPE
+3fdce0d1acec   exercise1_microservices-network   bridge    local
+3c2e618481b2   bridge                            bridge    local
+a729ff08f9c6   host                              host      local
+24eaeadf553b   none                              null      local
