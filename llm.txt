@@ -1,0 +1,11 @@
+LLM Usage Report
+
+Used LLM Tool: Claude Code (Anthropic's Claude Sonnet 4)
+
+Motivation: Implement microservices in 3 different languages quickly and then checking/reading the code to verify it works
+
+How LLM Helped: Generated working code for Python/FastAPI, Go HTTP server, Clojure Ring service, and Docker configurations
+
+Mistakes LLM Made: Unused imports in Go causing build failures, unused variables in Python
+
+What LLM Couldn't Provide: I couldn't trust the result blindly so I had to make checks of my own
